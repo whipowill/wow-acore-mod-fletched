@@ -1,10 +1,10 @@
 # Fletched for AzerothCore
 
+**This doesn't really change the hunter.** It hides the mana and calls it Focus. Underneath it is still mana, shots cost the same, and in combat it comes back at the normal rate. The one real difference: after a fight, the bar fills up quickly.
+
 An AzerothCore module that makes hunter mana feel less like magic and more like **Focus**, the power hunter pets use.
 
 A hunter isn't a spellcaster. Every shot takes some Focus, and a long fight can use it all up. Once the fight is over it comes back by itself in about half a minute, with no need to sit and drink.
-
-It is not the same as the pet's Focus: underneath it is still mana, so nothing else in the game has to change. In combat, shots cost the same and mana comes back at the normal rate.
 
 ![A hunter's bar that says Focus 100 / 100, in the same orange as the pet's bar below it](https://i.imgur.com/4AG9V2i.jpeg)
 
