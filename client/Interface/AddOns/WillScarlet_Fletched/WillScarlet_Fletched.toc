@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Will Scarlet's Fletched
+## Notes: Hunters' mana bars look like the pet's Focus bar: its color, and "Focus" instead of "Mana" on the bar and in spell tooltips.
+## Author: Will Scarlet
+## Version: 1.0
+## DefaultState: enabled
+
+WillScarlet_Fletched.lua

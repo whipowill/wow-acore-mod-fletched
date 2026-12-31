@@ -1,0 +1,33 @@
+[worldserver]
+
+###################################################################################################
+# FLETCHED
+#
+#    Hunters get their mana back quickly out of combat, like a pet its Focus.
+###################################################################################################
+
+#
+#    Fletched.Enable
+#        Default:     1 - (On)
+#                     0 - (Off)
+#
+
+Fletched.Enable = 1
+
+#
+#    Fletched.PercentPerSecond
+#        Description: How much of the full mana bar comes back each second out of combat, the normal regeneration included.
+#                     `.reload config` applies a change.
+#                     3 fills an empty bar in 33 seconds, 5 in 20 seconds. A pet's Focus: 6.
+#        Default:     3
+#
+
+Fletched.PercentPerSecond = 3
+
+#
+#    Fletched.InCombat.PercentPerSecond
+#        Description: The same in combat. `.reload config` applies a change.
+#        Default:     0 - (Off, only the normal regeneration)
+#
+
+Fletched.InCombat.PercentPerSecond = 0
