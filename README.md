@@ -1,6 +1,6 @@
 # Fletched for AzerothCore
 
-An AzerothCore module that makes hunter mana feel less like magic and more like **Focus**, the power hunter pets use.
+An AzerothCore module that turns hunter mana into **Focus**, the power hunter pets use.
 
 A hunter isn't a spellcaster. Every shot takes some Focus, and a long fight can use it all up. Once the fight is over it comes back by itself in about half a minute, with no need to sit and drink.
 
